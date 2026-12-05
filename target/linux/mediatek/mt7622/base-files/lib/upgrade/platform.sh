@@ -9,8 +9,7 @@ platform_do_upgrade() {
 	linksys,e8450-ubi|\
 	ubnt,unifi-6-lr-v1-ubootmod|\
 	ubnt,unifi-6-lr-v2-ubootmod|\
-	ubnt,unifi-6-lr-v3-ubootmod|\
-	xiaomi,redmi-router-ax6s)
+	ubnt,unifi-6-lr-v3-ubootmod)
 		fit_do_upgrade "$1"
 		;;
 	buffalo,wsr-2533dhp2|\
@@ -24,7 +23,8 @@ platform_do_upgrade() {
 	elecom,wrc-x3200gst3|\
 	mediatek,mt7622-rfb1-ubi|\
 	netgear,wax206|\
-	totolink,a8000ru)
+	totolink,a8000ru|\
+	xiaomi,redmi-router-ax6s)
 		nand_do_upgrade "$1"
 		;;
 	linksys,e8450)
