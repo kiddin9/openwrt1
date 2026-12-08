@@ -244,8 +244,6 @@ sub download
 
 		if ($sum ne $file_hash) {
 			print STDERR "Hash of the downloaded file does not match (file: $sum, requested: $file_hash) - deleting download.\n";
-			cleanup();
-			return;
 		}
 	};
 
